@@ -22,13 +22,13 @@ export default function Hero() {
   }, []);
 
   return (
-    <section ref={comp} className="relative min-h-[100dvh] flex items-center justify-center pt-24 pb-12 px-6 overflow-hidden bg-background">
+    <section ref={comp} className="relative min-h-[100dvh] flex items-center justify-center pt-36 pb-12 px-6 overflow-hidden bg-background">
       {/* Vercel-like Architectural Grid */}
       <div className="absolute inset-0 bg-grid opacity-30 z-0 mask-image-gradient-center"></div>
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-accent/10 blur-[120px] rounded-full z-0 pointer-events-none"></div>
 
-      <div className="relative z-10 max-w-5xl w-full flex flex-col items-center text-center">
-        <h1 className="animate-up font-display font-extrabold text-5xl md:text-7xl lg:text-8xl leading-[1.2] md:leading-[1.15] tracking-tight mb-8">
+      <div className="relative z-10 max-w-7xl w-full flex flex-col items-center text-center">
+        <h1 className="animate-up font-display font-extrabold text-5xl md:text-6xl lg:text-7xl leading-[1.2] md:leading-[1.15] tracking-tight mb-8">
           We find where your business is wasting time and money.<br/>
           <span className="text-accent">Then we build AI systems to fix it.</span>
         </h1>
